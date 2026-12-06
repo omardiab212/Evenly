@@ -1,10 +1,9 @@
 import 'package:evently_app/core/theme/app_colors.dart';
 import 'package:flutter/material.dart';
-import 'app_colors.dart';
 
 class AppTheme {
 
-  AppColors appColors ;
+   AppColors appColors ;
   AppTheme(this.appColors) ;
 
   ThemeData get theme => ThemeData(
@@ -32,7 +31,9 @@ class AppTheme {
           bodySmall: TextStyle(color: appColors.mainTextColor) ,) ,
 
     scaffoldBackgroundColor: appColors.backgroundColor,
-
+    appBarTheme: AppBarTheme(
+      backgroundColor: appColors.backgroundColor,
+    ),
 
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(

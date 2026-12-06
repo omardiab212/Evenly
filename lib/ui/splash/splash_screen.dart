@@ -1,5 +1,5 @@
 import 'package:evently_app/core/config/app_config.dart';
-import 'package:evently_app/ui/onBoarding/set_up.dart';
+import 'package:evently_app/ui/setup/set_up.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
