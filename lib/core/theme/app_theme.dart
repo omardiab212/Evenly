@@ -3,8 +3,9 @@ import 'package:flutter/material.dart';
 
 class AppTheme {
 
-   AppColors appColors ;
+  AppColors appColors ;
   AppTheme(this.appColors) ;
+
 
   ThemeData get theme => ThemeData(
 
@@ -34,7 +35,44 @@ class AppTheme {
     appBarTheme: AppBarTheme(
       backgroundColor: appColors.backgroundColor,
     ),
-
+    inputDecorationTheme: InputDecorationTheme(
+      suffixIconColor: appColors.disableColor,
+      prefixIconColor: appColors.disableColor,
+      border: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(width: 1 , color: appColors.mainColor)
+      ),
+      focusedBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(width: 1 , color: appColors.mainColor)
+      ),
+      focusedErrorBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(width: 1 , color: appColors.errorColor),
+      ),
+      errorBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(width: 1 , color: appColors.errorColor)
+      ),
+      disabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(width: 1 , color: appColors.mainColor)
+      ),
+      enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(width: 1 , color: appColors.mainColor)
+      ),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style: OutlinedButton.styleFrom(
+        shape: RoundedRectangleBorder(borderRadius: BorderRadiusGeometry.circular(16)) ,
+          minimumSize: Size(double.infinity, 56),
+          textStyle: TextStyle(
+              fontSize: 16 ,
+              fontWeight: .bold
+          )
+      )
+    ),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
         backgroundColor: appColors.mainColor,
@@ -46,7 +84,8 @@ class AppTheme {
           fontWeight: .bold
         )
       )
-    )
+    ),
+
   );
 
 
