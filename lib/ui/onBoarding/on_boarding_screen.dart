@@ -1,5 +1,6 @@
 import 'package:evently_app/core/config/app_config.dart';
 import 'package:evently_app/core/l10n/app_localizations.dart';
+import 'package:evently_app/ui/login/login.dart';
 import 'package:evently_app/ui/onBoarding/on_boarding_model.dart';
 import 'package:evently_app/ui/splash/splash_screen.dart';
 import 'package:flutter/material.dart';
@@ -33,7 +34,7 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
   }
 
   void _onSkipPressed() {
-    Navigator.pushReplacementNamed(context, SplashScreen.routeName);
+    Navigator.pushReplacementNamed(context, Login.routeName);
   }
 
   void _onBackPressed() {

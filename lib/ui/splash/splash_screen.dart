@@ -1,5 +1,7 @@
 import 'package:evently_app/core/config/app_config.dart';
+import 'package:evently_app/ui/HomeScreen/home_screen.dart';
 import 'package:evently_app/ui/setup/set_up.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -15,8 +17,12 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     super.initState();
+    User ? user = FirebaseAuth.instance.currentUser ;
     Future.delayed(Duration(seconds: 3) , (){
-          Navigator.pushReplacementNamed(context, SetUp.routeName) ;
+          Navigator.pushReplacementNamed(
+            // ignore: use_build_context_synchronously
+            context,
+              user==null ? SetUp.routeName : HomeScreen.routeName) ;
     });
   }
   @override
